@@ -1,0 +1,5 @@
+streamlit
+python-pptx
+pdfplumber
+pillow
+pymupdf
